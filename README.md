@@ -101,7 +101,7 @@ Contributed to real client projects while gaining practical experience in modern
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi&theme=dark&perline=5" alt="Backend Technologies"/>
 
-`Node.js` `Express.js` `Spring Boot` `FastAPI`
+`Node.js` `Express.js` `Spring Boot` 
 
 `REST APIs` `GraphQL` `JWT` `Spring Security`
 
